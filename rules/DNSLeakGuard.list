@@ -1,0 +1,18 @@
+# Anti-DNS-Leak Guard Rules
+# 1. 收口 DoT / DoQ (853) 旁路流量走代理，防本地明文暴露且避免强制 REJECT 导致手机私人 DNS 断网
+DST-PORT,853
+
+# 2. 主流 DNS 泄露 / WebRTC / IP 匿名检测站点强制走代理，防误直连
+DOMAIN-SUFFIX,dnsleaktest.com
+DOMAIN-SUFFIX,dnsleak.com
+DOMAIN-SUFFIX,ipleak.net
+DOMAIN-SUFFIX,browserleaks.com
+DOMAIN-SUFFIX,browserleaks.net
+DOMAIN-SUFFIX,whoer.net
+DOMAIN-SUFFIX,whoer.com
+DOMAIN-SUFFIX,bash.ws
+DOMAIN-SUFFIX,doileak.com
+DOMAIN-SUFFIX,perfect-privacy.com
+DOMAIN-SUFFIX,surfsharkdns.com
+DOMAIN-SUFFIX,mullvad.net
+DOMAIN-SUFFIX,check.torproject.org
