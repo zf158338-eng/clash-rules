@@ -16,7 +16,7 @@ https://raw.githubusercontent.com/zf158338-eng/clash-rules/main/ai-residential.i
 https://raw.githubusercontent.com/zf158338-eng/clash-rules/main/acl4ssr-online-nodnsleak.ini
 ```
 
-> 仅在原版 `ACL4SSR_Online.ini` 基础上叠加防 DNS 泄露配置，11 个策略组与全部分流规则保持原样。
+> 在原版 `ACL4SSR_Online.ini` 基础上叠加防 DNS 泄露底座、补入 `rules/DirectCN.list` 国内视频/PCDN 直连规则，并将 `🎯 全球直连` 锁定为仅 `DIRECT` 防误切（保留 `🛑 全球拦截` / `🍃 应用净化` 默认 `REJECT` 去广告及 `DIRECT` 应急放行开关）。
 
 ## 适用面板设置（edg / Subconverter）
 
