@@ -116,6 +116,14 @@ DOMAIN,aiplatform.googleapis.com
 DOMAIN-SUFFIX,antigravity.google.com
 DOMAIN-SUFFIX,oauth2.goog
 DOMAIN-SUFFIX,sandbox.googleapis.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,clients6.google.com
+DOMAIN,myaccount.google.com
+DOMAIN,ogs.google.com
+DOMAIN,apis.google.com
+DOMAIN-SUFFIX,pki.goog
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN-SUFFIX,antigravity.goog
 
 # xAI / Grok
 DOMAIN-SUFFIX,x.ai
