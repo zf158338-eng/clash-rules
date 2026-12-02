@@ -50,3 +50,5 @@ https://raw.githubusercontent.com/zf158338-eng/clash-rules/main/acl4ssr-online-n
 - **强化国内直连与防误切**：
   - `🎯 全球直连` 锁定为仅 `DIRECT`，防止客户端缓存或误触将直连流量发往海外代理。
   - 接入 `rules/DirectCN.list` + `blackmatrix7/ChinaMedia.list` + `blackmatrix7/China.list` 并置于 `ProxyGFWlist` / `ProxyMedia` 之前，确保 `.cn` 全域名、国内 IP 测速站（`ip138.com` / `ipip.net` / `cip.cc` / `itdog.cn` / `speedtest.cn`）与国内主流视频 CDN（B站、抖音、快手、小红书、爱奇艺、优酷、腾讯视频、芒果TV）全速直连；同时保留 `ip.sb` / `ipinfo.io` / `ping0.cc` 走代理方便检测代理纯净度。
+- **终端隐私与遥测拦截（双模板通用）**：
+  - 新增 [`rules/VivoTelemetryReject.list`](rules/VivoTelemetryReject.list) 并接入 `ai-residential.ini` 与 `acl4ssr-online-nodnsleak.ini` 的 `🍃 应用净化` 分组（默认 `REJECT`，保留 `DIRECT` 开关），置于 `DirectCN.list` / `GEOIP,CN` 之前；拦截 vivo 埋点/标识/HTTPDNS 与三大运营商 DM 自注册域名，不影响推送、应用商店、系统更新、蓝心小V 及 PC/其他设备日常使用。

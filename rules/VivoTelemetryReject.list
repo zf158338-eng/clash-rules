@@ -1,0 +1,32 @@
+# 内容：vivo 国行遥测统计（VCode / stsdk）与三大运营商 DM / 自注册拦截规则
+# 维护：zf158338-eng/clash-rules
+# 说明：置于 DirectCN.list / China.list / GEOIP,CN 之前，归入「🍃 应用净化」（默认 REJECT，保留 DIRECT 应急开关）；
+#       不影响 vivo 官网/商城、应用商店、推送（vpush/vhs）、系统升级（sysupgrade）、蓝心小V、PC/其他设备日常使用；
+#       刻意未拦截 appupgrade.vivo.com.cn / stappupgrade.vivo.com.cn，保留系统应用正常更新。
+
+# 1. vivo 统计埋点（stsdk 系列，覆盖 monitor-stsdk / moni-onrt-stsdk / onrt-newdev-stsdk / abeacdataort-stsdk 等连字符前缀）
+DOMAIN-KEYWORD,stsdk.vivo.com.cn
+
+# 2. vivo 其它遥测与设备标识上报端点
+DOMAIN-SUFFIX,err-up.vivo.com.cn
+DOMAIN-SUFFIX,ro-up.vivo.com.cn
+DOMAIN-SUFFIX,dsplog.vivo.com.cn
+DOMAIN-SUFFIX,tdc.vivo.com.cn
+DOMAIN-SUFFIX,vcode-od.vivo.com.cn
+DOMAIN-SUFFIX,vcode-api.vivo.com.cn
+DOMAIN-SUFFIX,vcode-api-fnk.vivo.com.cn
+DOMAIN-SUFFIX,str-vcode-fenghuang-prd-bj.vivo.com.cn
+DOMAIN-SUFFIX,vcodevisual.vivo.xyz
+DOMAIN-SUFFIX,unified-id-api.vivo.com.cn
+DOMAIN-SUFFIX,identifier-api.vivo.com.cn
+
+# 3. 防绕过：vivo 系统组件自带 HTTPDNS（拦截后回退系统/Clash DNS，防止直拿 IP 跳过域名规则）
+DOMAIN-SUFFIX,httpdns.vivo.com.cn
+
+# 4. 三大运营商 DM / 自注册组件
+# 中国移动 DM（彩讯 SDK：a.fxltsbl.com / b.fxltsbl.com / auc.fxltsbl.com 等）
+DOMAIN-SUFFIX,fxltsbl.com
+# 中国电信自注册
+DOMAIN,zzhc.vnet.cn
+# 中国联通 SystemHelper / DM
+DOMAIN,dm.wo.com.cn
