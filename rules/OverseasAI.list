@@ -103,6 +103,19 @@ DOMAIN-SUFFIX,idx.google.com
 DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
+# Antigravity / Google Auth & API（避免认证与区域检测漂移到常规线路）
+DOMAIN,play.googleapis.com
+DOMAIN,oauth2.googleapis.com
+DOMAIN,accounts.google.com
+DOMAIN,www.googleapis.com
+DOMAIN,people.googleapis.com
+DOMAIN,oauth2.mtls.googleapis.com
+DOMAIN,www.mtls.googleapis.com
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN-SUFFIX,antigravity.google.com
+DOMAIN-SUFFIX,oauth2.goog
+DOMAIN-SUFFIX,sandbox.googleapis.com
 
 # xAI / Grok
 DOMAIN-SUFFIX,x.ai
