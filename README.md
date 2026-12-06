@@ -45,7 +45,7 @@ https://raw.githubusercontent.com/zf158338-eng/clash-rules/main/acl4ssr-online-n
 
 ## `ai-residential.ini` 核心分组说明
 
-- `🏠 住宅IP`（`fallback`）：通过通用正则自动收录 `住宅 / 家宽 / 家宅 / 双ISP / 原生 / 静态 / ISP / Residential / Home` 节点，同时严格剔除香港（HK）、澳门（MO）、中国大陆（CN）、伊朗（IR）、俄罗斯（RU）、白俄罗斯（BY）、朝鲜（KP）、叙利亚（SY）、古巴（CU）及提示信息节点。
+- `🏠 住宅IP`（`select`）+ `⚡ 住宅自动测速`（`url-test`，300s / timeout=8000 / tolerance=100）：默认走 `⚡ 住宅自动测速` 自动优选低延迟住宅节点，同时支持在 `🏠 住宅IP` 内手动点选任意住宅节点；通过通用正则自动收录 `住宅 / 家宽 / 家宅 / 双ISP / 原生 / 静态 / ISP / Residential / Home` 节点，同时严格剔除香港（HK）、澳门（MO）、中国大陆（CN）、伊朗（IR）、俄罗斯（RU）、白俄罗斯（BY）、朝鲜（KP）、叙利亚（SY）、古巴（CU）及提示信息节点。
 - `🤖 国外AI`（`select`）：默认优先使用 `🏠 住宅IP`，并把 AI 规则置于微软、谷歌、媒体规则之前，禁止香港及受限地区节点进入。
 - **强化国内直连与防误切**：
   - `🎯 全球直连` 锁定为仅 `DIRECT`，防止客户端缓存或误触将直连流量发往海外代理。
