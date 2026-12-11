@@ -297,4 +297,5 @@ DOMAIN-SUFFIX,minimaxi.com
 
 # 7. 自建 Minecraft 服务器直连（魔塔MC）
 DOMAIN,mc.sysc.dpdns.org
+DOMAIN-SUFFIX,sysc.dpdns.org
 IP-CIDR,47.243.244.180/32,no-resolve
