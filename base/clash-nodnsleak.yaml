@@ -75,6 +75,7 @@ dns:
     - "+.mcdn.bilivideo.cn"
     - "+.mcdn.bilivideo.com"
     - "mc.sysc.dpdns.org"
+    - "+.sysc.dpdns.org"
   default-nameserver:
     - 223.5.5.5
     - 119.29.29.29
