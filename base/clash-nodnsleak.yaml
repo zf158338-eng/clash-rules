@@ -76,6 +76,10 @@ dns:
     - "+.mcdn.bilivideo.com"
     - "mc.sysc.dpdns.org"
     - "+.sysc.dpdns.org"
+    - "+.xfyun.cn"
+    - "+.xf-yun.com"
+    - "+.iflytek.com"
+    - "+.voicecloud.cn"
   default-nameserver:
     - 223.5.5.5
     - 119.29.29.29
